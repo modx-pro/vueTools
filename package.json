@@ -30,7 +30,7 @@
     "cross-env": "^10.1.0",
     "postcss": "^8.5.26",
     "postcss-prefix-selector": "^2.1.1",
-    "rimraf": "^6.1.3",
+    "rimraf": "^6.1.4",
     "vite": "^6.4.3"
   },
   "engines": {
